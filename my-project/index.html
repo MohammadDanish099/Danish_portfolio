@@ -156,22 +156,63 @@ section{
 
 /* SKILLS */
 
-.skills{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
+/* MODERN TECHNICAL SKILLS */
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
 }
 
-.skill-card{
-    background:#1e293b;
-    padding:25px;
-    border-radius:15px;
-    transition:.4s;
+.skill-card {
+    background: linear-gradient(145deg, #1e293b, #111827);
+    border: 1px solid rgba(56, 189, 248, 0.15);
+    padding: 28px;
+    border-radius: 18px;
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
 }
 
-.skill-card:hover{
-    transform:translateY(-10px);
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 12px 35px rgba(56, 189, 248, 0.13);
 }
+
+.skill-icon {
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.skill-card h3 {
+    color: #38bdf8;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.skill-tags span {
+    background: rgba(56, 189, 248, 0.09);
+    color: #cbd5e1;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.skill-tags span:hover {
+    background: #38bdf8;
+    color: #0b1120;
+    transform: scale(1.05);
+}
+
 
 /* PROJECTS */
 
@@ -334,7 +375,7 @@ nav ul{
 
         <div class="skill-card">
             <h3>Programming</h3>
-            <p>Python, Java, C</p>
+            <p>Python</p>
         </div>
 
         <div class="skill-card">
@@ -349,7 +390,7 @@ nav ul{
 
         <div class="skill-card">
             <h3>Soft Skills</h3>
-            <p>Problem Solving, Teamwork</p>
+            <p>Problem Solving,Quick Learner, Teamwork</p>
         </div>
 
     </div>
@@ -371,10 +412,9 @@ nav ul{
         </div>
 
         <div class="project-card">
-            <h3>Udemy Price Prediction</h3>
+            <h3>NMAMIT Campus Event & Location Booking Portal</h3>
             <p>
-                Machine learning model using data analysis
-                techniques.
+               Full-Stack Booking System with Role-Based Access and MongoDB Integration.
             </p>
         </div>
 
